@@ -1,0 +1,22 @@
+{
+  "name": "meeting-room",
+  "version": "0.1.0",
+  "description": "Single-room meeting booking app",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "migrate": "node -e \"require('./db').migrate()\"",
+    "seed": "node seed.js",
+    "smoke": "bash scripts/smoke.sh"
+  },
+  "dependencies": {
+    "@fastify/static": "^8.0.0",
+    "better-sqlite3": "^11.5.0",
+    "fastify": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

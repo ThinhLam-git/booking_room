@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"\\\\\\\\wsl.localhost\\\\Ubuntu\\\\home\\\\team3\\\\lucas\\\\booking-room\")",
+      "Read(//c/Users/team3/.claude/plugins/cache/claude-code-skills/product-skills/2.3.3/skills/ui-design-system/**)",
+      "Read(//c/Users/team3/.claude/plugins/cache/claude-code-skills/product-skills/2.3.3/skills/ui-design-system/scripts/**)",
+      "Bash(python \"C:/Users/team3/.claude/plugins/cache/claude-code-skills/product-skills/2.3.3/skills/ui-design-system/scripts/design_token_generator.py\" \"#2563EB\" modern css)",
+      "Bash(python *)",
+      "Bash(ls *)",
+      "Bash(cd \"\\\\\\\\wsl.localhost\\\\Ubuntu\\\\home\\\\team3\\\\lucas\\\\booking-room\")",
+      "Bash(mkdir -p public migrations routes scripts)",
+      "Read(///wsl.localhost/Ubuntu/wsl.localhost/Ubuntu/home/team3/lucas/**)",
+      "PowerShell(wsl -d Ubuntu -- bash -lc \"which node && node --version && which npm && npm --version\" 2>&1)",
+      "PowerShell(wsl -l -v 2>&1)",
+      "PowerShell(wsl -d Ubuntu -- bash -lc 'command -v node; command -v npm; node --version 2>/dev/null; npm --version 2>/dev/null; echo DONE')",
+      "PowerShell(npm *)",
+      "Bash(curl -fsS http://localhost:3001/healthz)",
+      "Bash(rm -f app.db app.db-wal app.db-shm app.db-journal)",
+      "Bash(ls -la *.db*)",
+      "Bash(BASE=http://localhost:3001 bash scripts/smoke.sh)",
+      "Bash(curl -fsS http://localhost:3001/)",
+      "Bash(curl -fsS http://localhost:3001/api/bookings)",
+      "PowerShell(Get-NetTCPConnection *)"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+app.db
+app.db-journal
+app.db-wal
+app.db-shm
+*.db.bak
+.env
+.DS_Store
